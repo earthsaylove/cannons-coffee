@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+ <body>
+     <div class="container">
+      <header>
+          <div class="brand">
+            <a href="index.html"
+              ><img
+                src="images/logo-nav.png"
+                alt="Cannons Coffee Logo, Beans of Joy"
+            /></a>
+            <h1>CANNONS COFFEE</h1>
+          </div>
+          <nav>
+        <a href="index.html">Home</a>
+            <a href="latte.html">Coffee</a>
+			<a href="latte.html">About</a>
+            <a href="inquiry.html">Inquiry</a>
+			<a href="login.html">Login</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+      </header>
+      <main>
+    <h1>Cannons Coffee Inquiry</h1>
+<form id="form" action="/my-handling-form-page" method="post">
+	<p>
+		<label for="name">Name:</label>
+		<input type="text" id="name" name="name" />
+	</p>
+	<p>
+		<label for="email">Email:</label>
+		<input type="email" id="email" name="email" />
+	</p>
+	<p>
+		<label for="phone">Phone:</label>
+		<input type="phone" id="phone" name="phone" />
+	</p>
+    	<p>
+		<label for="comment">Comment:</label>
+		<input type="comment" id="comment" name="comment" />
+	</p>
+	<p>
+		<label for="flavor">Favorite Flavor:</label>
+		<select id="flavor" name="flavor" required>
+			<option value="">--Please choose an option--</option>
+			<option value="hazelnut">Hazelnut</option>
+			<option value="frenchvanilla">French Vanilla</option>
+			<option value="peppermintmocha">Peppermint Mocha</option>
+		</select>
+	</p>
+	<p>Are you interested in buying coffee or seeking employment?</p>
+	<div>
+		<input type="radio" id="order" name="routing" value="order" />
+		<label for="order">Coffee Order</label>
+		<input type="radio" id="employment" name="routing" value="employment" />
+		<label for="employment">Employment</label>
+	</div>
+	<p>
+		<button type="submit">Submit</button>
+	</p>
+</form>
+</main>
+ <footer>
+        <img src="images/logo-footer.png" alt="Cannons Coffee, Beans of Joy! Est. 2014"/>
+        <p> © 2026 Cannons Coffee. All Rights Reserved.</p>
+      </footer>
+<script src="js/custom-inquiry.js"></script>
+    </body>
+</html>
