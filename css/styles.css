@@ -132,6 +132,10 @@ h3 {
   text-transform: none;
 }
 
+h4 {
+  color: #ffffff;
+}
+
 .button {
   display: inline-block;
   padding: 1rem;
